@@ -175,6 +175,12 @@ Most misses are `answer_directly` vs. `acknowledge_and_inform` — adjacent stra
 
 The app runs in three modes: **Full Pipeline**, **Baseline**, and **Side-by-Side**. The screenshots below are from the Side-by-Side mode, where the same customer message is sent to both systems simultaneously.
 
+**Demo video** — full walkthrough of the Full Pipeline mode including emotion detection, RAG retrieval, CoT strategy, and the "What just happened?" trace panel:
+
+[▶ Download demo video (GenAI-BrightSmile-Demo.mov)](https://github.com/Steven-codes666/BrightSmile-AI-Agent/releases/download/v1.0/GenAI-BrightSmile-Demo.mov)
+
+---
+
 **Scenario 1 — Price concern**
 Customer: *"How much is the teeth whitening package? Honestly that seems a bit steep."*
 Full Pipeline detects `hesitant` emotion and responds with `Acknowledge & Inform`, grounding the answer in real KB prices ($349/$549). Baseline invents a "$200–$600" range that does not exist in any clinic document.
