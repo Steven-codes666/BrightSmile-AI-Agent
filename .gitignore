@@ -1,0 +1,32 @@
+# ── Secrets ───────────────────────────────────────────────
+.env
+.streamlit/secrets.toml
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# ── Generated / runtime data ──────────────────────────────
+data/faiss.index
+data/chunks.json
+data/conversation_log.jsonl
+data/cost_log.jsonl
+
+# ── Large binary / presentation files ─────────────────────
+*.pptx
+slide_previews/
+assets/brightsmile_side_by_side*.png
+
+# ── OS / editor ───────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+.vscode/
+.idea/
+*.swp
+.~*

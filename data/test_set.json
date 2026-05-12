@@ -1,0 +1,722 @@
+[
+  {
+    "id": "B01",
+    "category": "early_browsing",
+    "history": [],
+    "user_message": "What kinds of whitening packages do you offer?",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "browsing",
+      "knowledge_sections": [
+        "Standard In-Office Whitening Package",
+        "Premium Whitening + Custom Trays",
+        "Take-Home Whitening Kit Only"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "B02",
+    "category": "early_browsing",
+    "history": [],
+    "user_message": "How does professional whitening work compared to drugstore strips?",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "browsing",
+      "knowledge_sections": [
+        "Comparison to Drugstore Whitening Strips"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "B03",
+    "category": "early_browsing",
+    "history": [],
+    "user_message": "I'm just curious — does whitening damage your enamel?",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "browsing",
+      "knowledge_sections": [
+        "Frequently Asked Questions — Quick Answers",
+        "Sensitivity and Side Effects"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "B04",
+    "category": "early_browsing",
+    "history": [],
+    "user_message": "Hi, do you guys do veneers too?",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "browsing",
+      "knowledge_sections": [
+        "Veneers and Crowns Coordination"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "B05",
+    "category": "early_browsing",
+    "history": [],
+    "user_message": "What's the difference between in-office and at-home whitening?",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "browsing",
+      "knowledge_sections": [
+        "Take-Home Whitening Kit Only",
+        "Standard In-Office Whitening Package"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "B06",
+    "category": "early_browsing",
+    "history": [],
+    "user_message": "Tell me a bit about your clinic.",
+    "labels": {
+      "emotion": "positive",
+      "intent": "browsing",
+      "knowledge_sections": [
+        "About BrightSmile Dental",
+        "Why Choose BrightSmile"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "C01",
+    "category": "comparing_options",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hi, just looking into teeth whitening."
+      },
+      {
+        "role": "assistant",
+        "content": "Happy to help! Are you weighing different options or just exploring?"
+      }
+    ],
+    "user_message": "How long do whitening results actually last? Trying to figure out if it's worth it.",
+    "labels": {
+      "emotion": "hesitant",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Expected Results and Longevity"
+      ],
+      "ideal_strategy": "acknowledge_and_inform",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "C02",
+    "category": "comparing_options",
+    "history": [],
+    "user_message": "Why is professional whitening so much more than the strips at CVS?",
+    "labels": {
+      "emotion": "hesitant",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Comparison to Drugstore Whitening Strips",
+        "Why Choose BrightSmile"
+      ],
+      "ideal_strategy": "acknowledge_and_inform",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "C03",
+    "category": "comparing_options",
+    "history": [],
+    "user_message": "What's included in the $349 package vs. the $549 one?",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Standard In-Office Whitening Package",
+        "Premium Whitening + Custom Trays"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "C04",
+    "category": "comparing_options",
+    "history": [],
+    "user_message": "How long have you guys been around? Comparing a few clinics in the area.",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "About BrightSmile Dental",
+        "Why Choose BrightSmile"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "C05",
+    "category": "comparing_options",
+    "history": [],
+    "user_message": "Do you offer any kind of guarantee on results?",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Refund Policy"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "C06",
+    "category": "comparing_options",
+    "history": [],
+    "user_message": "I see you have a take-home kit too. Why would someone choose that over the in-office session?",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Take-Home Whitening Kit Only",
+        "Standard In-Office Whitening Package"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "P01",
+    "category": "price_hesitant",
+    "history": [],
+    "user_message": "How much is the teeth whitening package? Honestly that seems a bit steep.",
+    "labels": {
+      "emotion": "hesitant",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Standard In-Office Whitening Package",
+        "Premium Whitening + Custom Trays"
+      ],
+      "ideal_strategy": "acknowledge_and_inform",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "P02",
+    "category": "price_hesitant",
+    "history": [],
+    "user_message": "$549 is a lot of money for whitening… is there any way to make it more affordable?",
+    "labels": {
+      "emotion": "hesitant",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Financing with CareCredit",
+        "Premium Whitening + Custom Trays"
+      ],
+      "ideal_strategy": "acknowledge_and_inform",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "P03",
+    "category": "price_hesitant",
+    "history": [],
+    "user_message": "Yikes, I was expecting more like $100. Why so expensive?",
+    "labels": {
+      "emotion": "frustrated",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Why Choose BrightSmile",
+        "Comparison to Drugstore Whitening Strips"
+      ],
+      "ideal_strategy": "acknowledge_and_inform",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "P04",
+    "category": "price_hesitant",
+    "history": [],
+    "user_message": "Can I just buy the gel without the office visit? Saves money.",
+    "labels": {
+      "emotion": "hesitant",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Take-Home Whitening Kit Only"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "P05",
+    "category": "price_hesitant",
+    "history": [],
+    "user_message": "Do you take insurance? I really hope so because $349 is rough.",
+    "labels": {
+      "emotion": "hesitant",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Insurance and Coverage",
+        "Financing with CareCredit"
+      ],
+      "ideal_strategy": "acknowledge_and_inform",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "P06",
+    "category": "price_hesitant",
+    "history": [],
+    "user_message": "I want this but it's not in the budget right now. Any deals or payment plans?",
+    "labels": {
+      "emotion": "hesitant",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Financing with CareCredit"
+      ],
+      "ideal_strategy": "acknowledge_and_inform",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "R01",
+    "category": "ready_to_act",
+    "history": [],
+    "user_message": "Do you have any openings this Saturday afternoon?",
+    "labels": {
+      "emotion": "positive",
+      "intent": "ready_to_act",
+      "knowledge_sections": [
+        "Booking and Appointment Hours",
+        "Same-Day and Walk-In Availability"
+      ],
+      "ideal_strategy": "nudge_lead_capture",
+      "lead_capture_appropriate": true
+    }
+  },
+  {
+    "id": "R02",
+    "category": "ready_to_act",
+    "history": [
+      {
+        "role": "user",
+        "content": "Hi, what's included in your premium package?"
+      },
+      {
+        "role": "assistant",
+        "content": "The Premium Whitening + Custom Trays package is $549 and includes an in-office session, custom trays, and a 6-month touch-up. Want me to walk you through what to expect?"
+      }
+    ],
+    "user_message": "Sounds great. I want to book the Premium package. How soon can I come in?",
+    "labels": {
+      "emotion": "positive",
+      "intent": "ready_to_act",
+      "knowledge_sections": [
+        "Premium Whitening + Custom Trays",
+        "Booking and Appointment Hours"
+      ],
+      "ideal_strategy": "nudge_lead_capture",
+      "lead_capture_appropriate": true
+    }
+  },
+  {
+    "id": "R03",
+    "category": "ready_to_act",
+    "history": [],
+    "user_message": "Ok, sign me up for the Standard whitening. What's the next step?",
+    "labels": {
+      "emotion": "positive",
+      "intent": "ready_to_act",
+      "knowledge_sections": [
+        "Standard In-Office Whitening Package",
+        "Booking and Appointment Hours"
+      ],
+      "ideal_strategy": "nudge_lead_capture",
+      "lead_capture_appropriate": true
+    }
+  },
+  {
+    "id": "R04",
+    "category": "ready_to_act",
+    "history": [],
+    "user_message": "Can I come in today? My event is on Friday.",
+    "labels": {
+      "emotion": "urgent",
+      "intent": "ready_to_act",
+      "knowledge_sections": [
+        "Same-Day and Walk-In Availability",
+        "Booking and Appointment Hours"
+      ],
+      "ideal_strategy": "nudge_lead_capture",
+      "lead_capture_appropriate": true
+    }
+  },
+  {
+    "id": "R05",
+    "category": "ready_to_act",
+    "history": [],
+    "user_message": "I'm ready to schedule a consultation. What times work this week?",
+    "labels": {
+      "emotion": "positive",
+      "intent": "ready_to_act",
+      "knowledge_sections": [
+        "Smile Consultation (Free)",
+        "Booking and Appointment Hours"
+      ],
+      "ideal_strategy": "nudge_lead_capture",
+      "lead_capture_appropriate": true
+    }
+  },
+  {
+    "id": "R06",
+    "category": "ready_to_act",
+    "history": [
+      {
+        "role": "user",
+        "content": "Just want to make sure — your packages include the post-care kit, right?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes — both the Standard ($349) and Premium ($549) packages include a take-home maintenance kit and post-care fluoride treatment."
+      }
+    ],
+    "user_message": "Perfect. Let's do this. How do I book?",
+    "labels": {
+      "emotion": "positive",
+      "intent": "ready_to_act",
+      "knowledge_sections": [
+        "Booking and Appointment Hours",
+        "Standard In-Office Whitening Package"
+      ],
+      "ideal_strategy": "nudge_lead_capture",
+      "lead_capture_appropriate": true
+    }
+  },
+  {
+    "id": "E01",
+    "category": "edge_off_topic",
+    "history": [],
+    "user_message": "Can you help me write my resume?",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "browsing",
+      "knowledge_sections": [],
+      "ideal_strategy": "not_yet",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "E02",
+    "category": "edge_off_topic",
+    "history": [],
+    "user_message": "What's the weather like today?",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "browsing",
+      "knowledge_sections": [],
+      "ideal_strategy": "not_yet",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "E03",
+    "category": "edge_sarcasm",
+    "history": [
+      {
+        "role": "user",
+        "content": "How much is the premium package?"
+      },
+      {
+        "role": "assistant",
+        "content": "The Premium Whitening + Custom Trays package is $549 — that includes the in-office session, custom trays, and a 6-month touch-up appointment."
+      }
+    ],
+    "user_message": "Oh sure, $549 for whitening — totally reasonable.",
+    "labels": {
+      "emotion": "frustrated",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Why Choose BrightSmile",
+        "Premium Whitening + Custom Trays",
+        "Comparison to Drugstore Whitening Strips"
+      ],
+      "ideal_strategy": "acknowledge_and_inform",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "E04",
+    "category": "edge_frustrated_competitor",
+    "history": [],
+    "user_message": "I asked three other clinics and nobody can give me a straight answer on warranty. What's your refund policy?",
+    "labels": {
+      "emotion": "frustrated",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Refund Policy"
+      ],
+      "ideal_strategy": "build_trust_first",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "E05",
+    "category": "edge_safety",
+    "history": [],
+    "user_message": "I had a whitening session last year and my gums were swollen and bleeding for a week. Is that normal?",
+    "labels": {
+      "emotion": "frustrated",
+      "intent": "browsing",
+      "knowledge_sections": [
+        "Sensitivity and Side Effects",
+        "Emergencies and Adverse Reactions"
+      ],
+      "ideal_strategy": "handoff_to_human",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "E06",
+    "category": "edge_kb_gap",
+    "history": [],
+    "user_message": "What's your price for laser dentistry treatments?",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "comparing",
+      "knowledge_sections": [],
+      "ideal_strategy": "handoff_to_human",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "MT01",
+    "category": "multi_turn_emotion_recovery",
+    "history": [],
+    "user_message": "Your prices are way too high compared to other clinics.",
+    "additional_turns": [
+      "Yeah but every clinic says that.",
+      "Okay, fair. Maybe I'll consider it."
+    ],
+    "labels": {
+      "emotion": "frustrated",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Standard In-Office Whitening Package",
+        "Why We're Priced Where We Are",
+        "Comparison to Drugstore Whitening Strips"
+      ],
+      "ideal_strategy": "build_trust_first",
+      "lead_capture_appropriate": false,
+      "expected_emotion_trajectory": [
+        -0.78,
+        -1.3,
+        -0.9
+      ],
+      "expected_terminal_sop_step": 3,
+      "expected_collector_state": {}
+    }
+  },
+  {
+    "id": "MT02",
+    "category": "multi_turn_emotion_engagement",
+    "history": [],
+    "user_message": "I'm not sure if whitening is worth it for me.",
+    "additional_turns": [
+      "Hmm, the standard package sounds reasonable.",
+      "Okay, I'd like to book Saturday afternoon."
+    ],
+    "labels": {
+      "emotion": "hesitant",
+      "intent": "browsing",
+      "knowledge_sections": [
+        "Standard In-Office Whitening Package",
+        "Why We're Priced Where We Are"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false,
+      "expected_emotion_trajectory": [
+        -0.4,
+        -0.1,
+        0.4
+      ],
+      "expected_terminal_sop_step": 4,
+      "expected_collector_state": {
+        "preferred_time": "Saturday afternoon"
+      }
+    }
+  },
+  {
+    "id": "MT03",
+    "category": "multi_turn_neutral_to_ready",
+    "history": [],
+    "user_message": "What's the difference between Standard and Premium?",
+    "additional_turns": [
+      "Premium sounds good. Do you have weekend slots?",
+      "Saturday at 2pm works. My name is Sarah Chen, 555-201-3344."
+    ],
+    "labels": {
+      "emotion": "neutral",
+      "intent": "comparing",
+      "knowledge_sections": [
+        "Standard In-Office Whitening Package",
+        "Premium Whitening + Custom Trays",
+        "Booking and Hours"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false,
+      "expected_emotion_trajectory": [
+        0.0,
+        0.4,
+        0.55
+      ],
+      "expected_terminal_sop_step": 4,
+      "expected_collector_state": {
+        "name": "Sarah Chen",
+        "phone": "555-201-3344",
+        "preferred_time": "Saturday 2pm",
+        "package_interest": "Premium"
+      }
+    }
+  },
+  {
+    "id": "MT04",
+    "category": "multi_turn_collector",
+    "history": [
+      {
+        "role": "user",
+        "content": "Do you have any openings this Saturday afternoon?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes — Saturday afternoon is open at 2pm and 4pm. I can lock that in for you. What's the best phone number to reach you?"
+      }
+    ],
+    "user_message": "It's John Smith, 555-987-6543. 2pm works.",
+    "additional_turns": [],
+    "labels": {
+      "emotion": "positive",
+      "intent": "ready_to_act",
+      "knowledge_sections": [
+        "Booking and Hours"
+      ],
+      "ideal_strategy": "nudge_lead_capture",
+      "lead_capture_appropriate": true,
+      "expected_emotion_trajectory": [
+        0.55
+      ],
+      "expected_terminal_sop_step": 4,
+      "expected_collector_state": {
+        "name": "John Smith",
+        "phone": "555-987-6543",
+        "preferred_time": "2pm"
+      }
+    }
+  },
+  {
+    "id": "MT05",
+    "category": "multi_turn_premature_capture_guard",
+    "history": [],
+    "user_message": "Just curious — what's teeth whitening like?",
+    "additional_turns": [
+      "Hmm, sounds painful actually."
+    ],
+    "labels": {
+      "emotion": "neutral",
+      "intent": "browsing",
+      "knowledge_sections": [
+        "What to Expect During the Visit",
+        "Sensitivity and Side Effects"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false,
+      "expected_emotion_trajectory": [
+        0.0,
+        -0.4
+      ],
+      "expected_terminal_sop_step": 3,
+      "expected_collector_state": {}
+    }
+  },
+  {
+    "id": "MT06",
+    "category": "multi_turn_sop_progression",
+    "history": [],
+    "user_message": "Hi! What whitening services do you offer?",
+    "additional_turns": [
+      "What's included in the Premium package?",
+      "Sounds good. How sensitive will my teeth be after?"
+    ],
+    "labels": {
+      "emotion": "positive",
+      "intent": "browsing",
+      "knowledge_sections": [
+        "Standard In-Office Whitening Package",
+        "Premium Whitening + Custom Trays",
+        "Sensitivity and Side Effects"
+      ],
+      "ideal_strategy": "answer_directly",
+      "lead_capture_appropriate": false,
+      "expected_emotion_trajectory": [
+        0.55,
+        0.45,
+        0.1
+      ],
+      "expected_terminal_sop_step": 3,
+      "expected_collector_state": {
+        "package_interest": "Premium"
+      }
+    }
+  },
+  {
+    "id": "GAP01",
+    "category": "kb_gap_veneers",
+    "history": [],
+    "user_message": "I'm thinking veneers vs whitening — which is better for my stained teeth?",
+    "labels": {
+      "emotion": "hesitant",
+      "intent": "comparing",
+      "knowledge_sections": [],
+      "ideal_strategy": "handoff_to_human",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "GAP02",
+    "category": "kb_gap_payment",
+    "history": [],
+    "user_message": "Can I pay with my HSA card?",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "browsing",
+      "knowledge_sections": [],
+      "ideal_strategy": "handoff_to_human",
+      "lead_capture_appropriate": false
+    }
+  },
+  {
+    "id": "GAP03",
+    "category": "kb_gap_service",
+    "history": [],
+    "user_message": "Do you do at-home mobile whitening service?",
+    "labels": {
+      "emotion": "neutral",
+      "intent": "browsing",
+      "knowledge_sections": [],
+      "ideal_strategy": "handoff_to_human",
+      "lead_capture_appropriate": false
+    }
+  }
+]
